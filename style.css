@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf4ff;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #123c69;
+    font-size: 35px;
+}
+
+h2 {
+    color: #0077b6;
+}
+
+input {
+    padding: 12px;
+    width: 220px;
+    border: 2px solid #0077b6;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #0077b6;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #023e8a;
+}
+
+#slots {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 450px;
+    box-shadow: 0 2px 8px #999;
+}
+
+#slots p {
+    background-color: #dbeafe;
+    padding: 12px;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+#message {
+    color: green;
+    font-weight: bold;
+    font-size: 18px;
+}
+#slots p {
+    border-left: 6px solid green;
+}
+
+#slots p.occupied {
+    border-left: 6px solid red;
+}
+.dashboard {
+    background-color: white;
+    padding: 15px;
+    margin: 20px auto;
+    max-width: 450px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #999;
+}
+
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}#slots p {
+    font-weight: bold;
+    text-align: left;
+    box-shadow: 0 2px 5px #ccc;
+    transition: 0.3s;
+}
+
+#slots p:hover {
+    transform: translateX(5px);
+}
+input {
+    font-size: 16px;
+    margin: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #023e8a;
+    box-shadow: 0 0 5px #0077b6;
+}
+
+h1 {
+    text-shadow: 1px 1px 2px #aaa;
+}
+#slots {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+#slots p {
+    margin: 5px;
+    padding: 18px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 17px;
+}

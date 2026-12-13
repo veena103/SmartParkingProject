@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Parking Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Smart Parking System</h1>
+    <h2>User Login</h2>
+
+    <input type="text" id="username"
+           placeholder="Enter Username">
+    <br><br>
+
+    <input type="password" id="password"
+           placeholder="Enter Password">
+    <br><br>
+
+    <button onclick="login()">Login</button>
+
+    <p id="message"></p>
+
+    <script>
+        function login() {
+            let user = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+
+            if (user === "admin" && pass === "1234") {
+                document.getElementById("message").innerHTML =
+                    "Login Successful!";
+                window.location.href = "index.html";
+            } else {
+                document.getElementById("message").innerHTML =
+                    "Invalid Username or Password!";
+            }
+        }
+    </script>
+
+</body>
+</html>

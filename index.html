@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Parking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Smart Parking System</h1>
+<p id="dateTime"></p>     
+<input type="text" id="vehicleNumber"
+       placeholder="Enter Vehicle Number">
+
+<button onclick="parkVehicle()">Park Vehicle</button>
+
+<button onclick="removeVehicle()">Remove Vehicle</button>
+<button onclick="searchVehicle()">Search Vehicle</button>
+<button onclick="clearSearch()">Clear</button>
+<botton onclick="showParkingFee()">Calculate Parking Fee</botton>
+<button onclick="showReceipt()">Generate Receipt</button>
+<button onclick="downloadReceipt()">Download Receipt</button>
+<h2>Admin Dashboard</h2>
+<button onclick="logout()">Admin Logout</button>
+<div class="dashboard">
+    <p>Total Slots: 5</p>
+    <p id="occupied">Occupied Slots: 0</p>
+    <p id="available">Available Slots: 5</p>
+</div>
+<h2>Parking Slots</h2>
+<h2>Book Parking Slot</h2>
+
+<input type="text" id="bookVehicle" placeholder="Enter Vehicle Number">
+
+<button onclick="bookSlot()">Book Slot</button>
+<button onclick="cancelBooking()">Cancel Booking</button>
+<div id="slots"></div>
+<p id="message"></p>
+<h2>Parking History</h2>
+<div id="history"></div>
+<button onclick="downloadReport()">Download Parking Report</button>
+<script src="script.js"></script>
+<footer>
+    <p>© 2026 Smart Parking System</p>
+    <p>Designed by CSE Students</p>
+</footer>
+</body>
+</html>
